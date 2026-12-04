@@ -19,7 +19,7 @@
   <p>Code for this project: <a href="https://github.com/Grey-Lancaster/Thermomaven" target="_blank">GitHub repository</a>.
   Release files: <a href="https://github.com/Grey-Lancaster/Thermomaven/releases/latest" target="_blank">latest release</a>.</p>
 
-  <p>Use <strong>Chrome or Edge on a computer</strong>, plug the board in by USB and click the button for your board.
+  <p>Use <strong>Chrome or Edge on a computer</strong>, plug the board in by USB and click the button below.
   After flashing, the screen guides you through WiFi setup (pick your network and type the password on the touch screen).
   Then open <code>http://thermomaven.local</code> to choose Home Assistant or standalone mode and enter your details.</p>
 
@@ -27,13 +27,10 @@
   already runs this firmware and keep its settings, use <code>http://thermomaven.local/update</code> with the
   <em>update.bin</em> file for your board from the <a href="https://github.com/Grey-Lancaster/Thermomaven/releases/latest" target="_blank">latest release</a>.</p>
 
-  <h2>1. 2.8-inch CYD &mdash; ILI9341 display, 320&times;240</h2>
-  <p>The standard Cheap Yellow Display (ESP32-2432S028).</p>
-  <esp-web-install-button manifest="./cyd.json" style="display: block; margin: 20px 0;"></esp-web-install-button>
-
-  <h2>2. 4.0-inch CYD &mdash; ST7796 display, 480&times;320</h2>
+  <h2>Freenove 4.0-inch ESP32 display &mdash; ST7796, 480&times;320</h2>
   <p>The <strong>Freenove ESP32 Display 4.0-inch</strong> (plain ESP32, resistive touch). On the first start it asks you
-  to touch targets on the screen to calibrate touch.</p>
+  to touch targets on the screen to calibrate touch. This is the only supported board for now; the 2.8-inch CYD
+  has not been made to work yet.</p>
   <esp-web-install-button manifest="./cyd40.json" style="display: block; margin: 20px 0;"></esp-web-install-button>
 
   <h2>Two ways to get the temperatures</h2>
@@ -42,7 +39,7 @@
       Enter your Home Assistant address, a long-lived token and the entity names on the display's web page.</li>
     <li><strong>Standalone</strong>: no Home Assistant needed; the display talks to the ThermoMaven cloud directly with your
       ThermoMaven account. It takes about 20 seconds after power-on to connect (the screen shows a countdown, then
-      &ldquo;ThermoMaven connected&rdquo;). New in 0.9 and so far tested on the 4.0-inch board only.</li>
+      &ldquo;ThermoMaven connected&rdquo;).</li>
   </ul>
 
   <h2>Do you need CH340 drivers?</h2>
