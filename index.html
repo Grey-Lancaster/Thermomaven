@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Web installer for the CYD ThermoMaven Display: flash an ESP32 Cheap Yellow Display to show and set a ThermoMaven probe's temperatures.">
-  <meta name="keywords" content="ESP32, CYD, ThermoMaven, meat thermometer, firmware, web installer, cheap yellow display">
+  <meta name="description" content="Web installer for the ThermoMaven Display: flash a Cheap Yellow Display or Freenove ESP32 display to show and set a ThermoMaven probe's temperatures.">
+  <meta name="keywords" content="ESP32, CYD, Freenove, ThermoMaven, meat thermometer, firmware, web installer, cheap yellow display">
   <meta name="author" content="Grey Lancaster">
   <title>ThermoMaven Display - Web Installer</title>
   <script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
@@ -13,9 +13,9 @@
 <body>
 
   <h1>Flash the ThermoMaven Display firmware (version 0.9.10)</h1>
-  <p><strong>Turns a Cheap Yellow Display (CYD) into a screen for your ThermoMaven wireless thermometer.</strong>
-  It shows the probe's current and grill temperatures, the cook state and estimated finish time, and you can tap the
-  target temperature to change it.</p>
+  <p><strong>Turns a Cheap Yellow Display (CYD) or Freenove ESP32 display into a screen for your ThermoMaven
+  wireless thermometer.</strong> It shows the probe's current and grill temperatures, the cook state and estimated
+  finish time, and you can tap the target temperature to change it.</p>
   <p>Code for this project: <a href="https://github.com/Grey-Lancaster/Thermomaven" target="_blank">GitHub repository</a>.
   Release files: <a href="https://github.com/Grey-Lancaster/Thermomaven/releases/latest" target="_blank">latest release</a>.</p>
 
@@ -53,8 +53,9 @@
   </ul>
 
   <h2>Do you need CH340 drivers?</h2>
-  <p>If your computer does not see the board when you click a button, install the CH340 USB-to-serial driver, then plug
-  the board in again:</p>
+  <p>The Freenove FNK0104S 4.0-inch ESP32-S3 display uses its chip's built-in USB -- no driver needed. For the other
+  two boards, if your computer does not see the board when you click a button, install the CH340 USB-to-serial
+  driver, then plug the board in again:</p>
   <ul>
     <li><a href="https://sparks.gogo.co.nz/assets/_site_/downloads/CH34x_Install_Windows_v3_4.zip" target="_blank">Windows driver (CH340)</a></li>
     <li><a href="https://sparks.gogo.co.nz/assets/_site_/downloads/CH34x_Install_Mac_v1.5.zip" target="_blank">Mac OS driver (CH340)</a></li>
