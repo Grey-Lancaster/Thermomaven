@@ -1,6 +1,6 @@
 {
-  "name": "ThermoMaven Display 0.9.7 (4.0-inch CYD, ST7796)",
-  "version": "0.9.7",
+  "name": "ThermoMaven Display 0.9.8 (4.0-inch CYD, ST7796)",
+  "version": "0.9.8",
   "builds": [
     {
       "chipFamily": "ESP32",
