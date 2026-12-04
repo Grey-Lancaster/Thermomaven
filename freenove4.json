@@ -1,6 +1,6 @@
 {
-  "name": "ThermoMaven Display 0.9.10 (Freenove FNK0104S 4.0-inch ESP32-S3)",
-  "version": "0.9.10",
+  "name": "ThermoMaven Display 0.9.19 (Freenove FNK0104S 4.0-inch ESP32-S3)",
+  "version": "0.9.19",
   "builds": [
     {
       "chipFamily": "ESP32-S3",

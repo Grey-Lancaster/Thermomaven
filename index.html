@@ -13,7 +13,7 @@
 
 <body>
 
-  <h1>Flash the ThermoMaven Display firmware (version 0.9.10)</h1>
+  <h1>Flash the ThermoMaven Display firmware (version 0.9.19)</h1>
   <p><strong>Turns a Cheap Yellow Display (CYD) or Freenove ESP32 display into a screen for your ThermoMaven
   wireless thermometer.</strong> It shows the probe's current and grill temperatures, the cook state and estimated
   finish time, and you can tap the target temperature to change it.</p>
@@ -44,6 +44,11 @@
   first start it asks you to touch targets on the screen to calibrate touch.</p>
   <esp-web-install-button manifest="./cyd28.json" style="display: block; margin: 20px 0;"></esp-web-install-button>
 
+  <h2>Freenove FNK0104B/AB 2.8-inch ESP32-S3 display &mdash; ILI9341, 320&times;240</h2>
+  <p>The <strong>Freenove FNK0104B/AB 2.8-inch display</strong> (ESP32-S3, capacitive touch). No touch calibration step
+  &mdash; this panel's touch controller reports screen coordinates directly.</p>
+  <esp-web-install-button manifest="./freenove28.json" style="display: block; margin: 20px 0;"></esp-web-install-button>
+
   <h2>Two ways to get the temperatures</h2>
   <ul>
     <li><strong>Home Assistant</strong>: reads and sets the probe through Home Assistant's ThermoMaven integration.
@@ -54,9 +59,9 @@
   </ul>
 
   <h2>Do you need CH340 drivers?</h2>
-  <p>The Freenove FNK0104S 4.0-inch ESP32-S3 display uses its chip's built-in USB -- no driver needed. For the other
-  two boards, if your computer does not see the board when you click a button, install the CH340 USB-to-serial
-  driver, then plug the board in again:</p>
+  <p>The two ESP32-S3 boards (Freenove FNK0104S 4.0-inch and Freenove FNK0104B/AB 2.8-inch) use their chip's
+  built-in USB -- no driver needed. For the other two boards, if your computer does not see the board when you
+  click a button, install the CH340 USB-to-serial driver, then plug the board in again:</p>
   <ul>
     <li><a href="https://sparks.gogo.co.nz/assets/_site_/downloads/CH34x_Install_Windows_v3_4.zip" target="_blank">Windows driver (CH340)</a></li>
     <li><a href="https://sparks.gogo.co.nz/assets/_site_/downloads/CH34x_Install_Mac_v1.5.zip" target="_blank">Mac OS driver (CH340)</a></li>
