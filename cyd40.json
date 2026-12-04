@@ -1,0 +1,16 @@
+{
+  "name": "ThermoMaven Display 0.9 (4.0-inch CYD, ST7796)",
+  "version": "0.9",
+  "builds": [
+    {
+      "chipFamily": "ESP32",
+      "improv": false,
+      "parts": [
+        {
+          "path": "cyd40.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}
