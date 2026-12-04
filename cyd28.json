@@ -1,6 +1,6 @@
 {
-  "name": "ThermoMaven Display 0.9.8 (2.8-inch yellow CYD, ILI9341)",
-  "version": "0.9.8",
+  "name": "ThermoMaven Display 0.9.10 (2.8-inch yellow CYD, ILI9341)",
+  "version": "0.9.10",
   "builds": [
     {
       "chipFamily": "ESP32",
