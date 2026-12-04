@@ -12,7 +12,7 @@
 
 <body>
 
-  <h1>Flash the ThermoMaven Display firmware (version 0.9.4)</h1>
+  <h1>Flash the ThermoMaven Display firmware (version 0.9.6)</h1>
   <p><strong>Turns a Cheap Yellow Display (CYD) into a screen for your ThermoMaven wireless thermometer.</strong>
   It shows the probe's current and grill temperatures, the cook state and estimated finish time, and you can tap the
   target temperature to change it.</p>
@@ -29,9 +29,13 @@
 
   <h2>Freenove 4.0-inch ESP32 display &mdash; ST7796, 480&times;320</h2>
   <p>The <strong>Freenove ESP32 Display 4.0-inch</strong> (plain ESP32, resistive touch). On the first start it asks you
-  to touch targets on the screen to calibrate touch. This is the only supported board for now; the 2.8-inch CYD
-  has not been made to work yet.</p>
+  to touch targets on the screen to calibrate touch.</p>
   <esp-web-install-button manifest="./cyd40.json" style="display: block; margin: 20px 0;"></esp-web-install-button>
+
+  <h2>2.8-inch yellow CYD &mdash; ILI9341, 320&times;240</h2>
+  <p>The original <strong>Cheap Yellow Display</strong> (ESP32-2432S028, yellow circuit board, resistive touch). On the
+  first start it asks you to touch targets on the screen to calibrate touch.</p>
+  <esp-web-install-button manifest="./cyd28.json" style="display: block; margin: 20px 0;"></esp-web-install-button>
 
   <h2>Two ways to get the temperatures</h2>
   <ul>
