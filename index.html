@@ -12,7 +12,7 @@
 
 <body>
 
-  <h1>Flash the ThermoMaven Display firmware (version 0.9.6)</h1>
+  <h1>Flash the ThermoMaven Display firmware (version 0.9.7)</h1>
   <p><strong>Turns a Cheap Yellow Display (CYD) into a screen for your ThermoMaven wireless thermometer.</strong>
   It shows the probe's current and grill temperatures, the cook state and estimated finish time, and you can tap the
   target temperature to change it.</p>
@@ -21,7 +21,8 @@
 
   <p>Use <strong>Chrome or Edge on a computer</strong>, plug the board in by USB and click the button below.
   After flashing, the screen guides you through WiFi setup (pick your network and type the password on the touch screen).
-  Then open <code>http://thermomaven.local</code> to choose Home Assistant or standalone mode and enter your details.</p>
+  The screen then tells you to open <code>http://thermomaven.local</code> (it also shows the board's IP address)
+  to enter your ThermoMaven details.</p>
 
   <p><strong>Note:</strong> installing from this page replaces the firmware on the board. To update a display that
   already runs this firmware and keep its settings, use <code>http://thermomaven.local/update</code> with the
@@ -39,9 +40,9 @@
 
   <h2>Two ways to get the temperatures</h2>
   <ul>
-    <li><strong>Home Assistant</strong> (default): reads and sets the probe through Home Assistant's ThermoMaven integration.
+    <li><strong>Home Assistant</strong>: reads and sets the probe through Home Assistant's ThermoMaven integration.
       Enter your Home Assistant address, a long-lived token and the entity names on the display's web page.</li>
-    <li><strong>Standalone</strong>: no Home Assistant needed; the display talks to the ThermoMaven cloud directly with your
+    <li><strong>Standalone</strong> (the default): no Home Assistant needed; the display talks to the ThermoMaven cloud directly with your
       ThermoMaven account. It takes about 20 seconds after power-on to connect (the screen shows a countdown, then
       &ldquo;ThermoMaven connected&rdquo;).</li>
   </ul>
