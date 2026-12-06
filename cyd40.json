@@ -1,6 +1,6 @@
 {
-  "name": "ThermoMaven Display 0.9.22 (Freenove ESP32 Display 4.0-inch, ST7796)",
-  "version": "0.9.22",
+  "name": "ThermoMaven Display 0.9.23 (Freenove ESP32 Display 4.0-inch, ST7796)",
+  "version": "0.9.23",
   "builds": [
     {
       "chipFamily": "ESP32",
